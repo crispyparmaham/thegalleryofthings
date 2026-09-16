@@ -31,12 +31,11 @@ s.price-item {
 }
 .price-column:has(.price--sold-out) {
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   flex-direction: column;
-
 }
 .price-column:has(.price--sold-out) .price {
-  align-items: center;
+  align-items: flex-start;
 }
 
 .price {

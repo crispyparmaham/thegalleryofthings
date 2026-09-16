@@ -1,0 +1,322 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie-Zustimmung" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie-Zustimmung" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: Wir und unsere Partner, einschließlich Shopify, verwenden Cookies und weitere Technologien, um dein Erlebnis individuell an dich anzupassen, dir Werbung zu zeigen und Analysen durchzuführen. Wir nutzen Cookies und andere Technologien für diese Zwecke nur mit deiner Zustimmung. Mehr Informationen findest du in unserer
+          - link "Datenschutzerklärung" [ref=e7] [cursor=pointer]:
+            - /url: http://shop.thegalleryofthings.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Einstellungen verwalten" [ref=e9]
+        - button "Akzeptieren" [ref=e10]
+        - button "Ablehnen" [ref=e11]
+  - link "Direkt zum Inhalt" [ref=e12] [cursor=pointer]:
+    - /url: "#MainContent"
+  - banner [ref=e15]:
+    - heading "the gallery of things" [level=1] [ref=e16]:
+      - link "the gallery of things" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "the gallery of things" [ref=e19]
+    - navigation [ref=e20]:
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - group [ref=e24]:
+            - button "Künstler*innen" [ref=e25] [cursor=pointer]:
+              - generic [ref=e26]: Künstler*innen
+              - img [ref=e27]
+        - listitem [ref=e29]:
+          - group [ref=e31]:
+            - button "Werke" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: Werke
+              - img [ref=e34]
+        - listitem [ref=e36]:
+          - group [ref=e38]:
+            - button "Sammlungen" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40]: Sammlungen
+              - img [ref=e41]
+        - listitem [ref=e43]:
+          - link "Über" [ref=e44] [cursor=pointer]:
+            - /url: /pages/uber
+            - generic [ref=e45]: Über
+    - generic [ref=e46]:
+      - group [ref=e48]:
+        - button "Suchen" [ref=e49] [cursor=pointer]:
+          - img [ref=e52]
+      - link "Einloggen" [ref=e54] [cursor=pointer]:
+        - /url: https://shop.thegalleryofthings.com/customer_authentication/redirect?locale=de&region_country=DE
+        - img [ref=e57]
+        - generic [ref=e59]: Einloggen
+      - link "Warenkorb" [ref=e60] [cursor=pointer]:
+        - /url: /cart
+        - img [ref=e62]
+        - generic [ref=e65]: Warenkorb
+  - main [ref=e66]:
+    - generic [ref=e71]:
+      - heading "Entdecken Sie unsere aktuellen Werke" [level=2] [ref=e72]
+      - link "Alle Werke ansehen" [ref=e74] [cursor=pointer]:
+        - /url: /collections/all
+    - generic [ref=e77]:
+      - heading "Spotlight" [level=2] [ref=e79]
+      - list "Slider" [ref=e81]:
+        - listitem [ref=e82]:
+          - generic [ref=e84]:
+            - img "Bubble Gum" [ref=e88]
+            - generic [ref=e91]:
+              - heading "Bubble Gum" [level=3] [ref=e92]:
+                - link "Bubble Gum" [ref=e93] [cursor=pointer]:
+                  - /url: /products/kat-vandal-bubble-gum
+              - generic [ref=e97]:
+                - generic [ref=e98]: Normaler Preis
+                - generic [ref=e99]: 3.300€
+        - listitem [ref=e100]:
+          - generic [ref=e102]:
+            - img "Daniela Luschin" [ref=e106]
+            - heading "Daniela Luschin" [level=3] [ref=e110]:
+              - link "Daniela Luschin" [ref=e111] [cursor=pointer]:
+                - /url: /pages/artists/daniela-luschin
+                - text: Daniela Luschin
+                - img [ref=e113]
+        - listitem [ref=e115]:
+          - generic [ref=e117]:
+            - img "SHEvolution - Kunst ist Wandel" [ref=e121]
+            - heading "SHEvolution - Kunst ist Wandel" [level=3] [ref=e125]:
+              - link "SHEvolution - Kunst ist Wandel" [ref=e126] [cursor=pointer]:
+                - /url: /collections/shevolution-kunst-ist-wandel
+                - text: SHEvolution - Kunst ist Wandel
+                - img [ref=e128]
+    - generic [ref=e132]:
+      - heading "Alle Werke" [level=2] [ref=e134]
+      - list "Slider" [ref=e136]:
+        - listitem [ref=e137]:
+          - generic [ref=e139]:
+            - img "Alles ist eins" [ref=e143]
+            - generic [ref=e146]:
+              - heading "Alles ist eins" [level=3] [ref=e147]:
+                - link "Alles ist eins" [ref=e148] [cursor=pointer]:
+                  - /url: /products/dorothea-bttger-alles-ist-eins
+              - generic [ref=e149]:
+                - generic [ref=e150]: "Anbieter:"
+                - generic [ref=e151]: Dorothea Böttger
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Normaler Preis
+                  - generic [ref=e156]: 1.300€
+        - listitem [ref=e157]:
+          - generic [ref=e159]:
+            - img "Apfel und Iris inkl. Collage" [ref=e163]
+            - generic [ref=e166]:
+              - heading "Apfel und Iris inkl. Collage" [level=3] [ref=e167]:
+                - link "Apfel und Iris inkl. Collage" [ref=e168] [cursor=pointer]:
+                  - /url: /products/susanne-linz-apfel-und-iris-inkl-collage
+              - generic [ref=e169]:
+                - generic [ref=e170]: "Anbieter:"
+                - generic [ref=e171]: Susanne Linz
+                - generic [ref=e174]:
+                  - generic [ref=e175]: Normaler Preis
+                  - generic [ref=e176]: 350€
+        - listitem [ref=e177]:
+          - generic [ref=e179]:
+            - img "Aufschwung" [ref=e183]
+            - generic [ref=e186]:
+              - heading "Aufschwung" [level=3] [ref=e187]:
+                - link "Aufschwung" [ref=e188] [cursor=pointer]:
+                  - /url: /products/sandrine-guyat-aufschwung
+              - generic [ref=e189]:
+                - generic [ref=e190]: "Anbieter:"
+                - generic [ref=e191]: Sandrine Guyat
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Normaler Preis
+                  - generic [ref=e196]: 1.600€
+        - listitem [ref=e197]:
+          - generic [ref=e199]:
+            - img "Berta" [ref=e203]
+            - generic [ref=e206]:
+              - heading "Berta" [level=3] [ref=e207]:
+                - link "Berta" [ref=e208] [cursor=pointer]:
+                  - /url: /products/susanne-linz-berta
+              - generic [ref=e209]:
+                - generic [ref=e210]: "Anbieter:"
+                - generic [ref=e211]: Susanne Linz
+                - generic [ref=e214]:
+                  - generic [ref=e215]: Normaler Preis
+                  - generic [ref=e216]: 350€
+        - listitem [ref=e217]:
+          - generic [ref=e219]:
+            - img "Blick durch die grüne Brille inkl. Collage" [ref=e223]
+            - generic [ref=e226]:
+              - heading "Blick durch die grüne Brille inkl. Collage" [level=3] [ref=e227]:
+                - link "Blick durch die grüne Brille inkl. Collage" [ref=e228] [cursor=pointer]:
+                  - /url: /products/susanne-linz-blick-durch-die-grne-brille-inkl-collage
+              - generic [ref=e229]:
+                - generic [ref=e230]: "Anbieter:"
+                - generic [ref=e231]: Susanne Linz
+                - generic [ref=e234]:
+                  - generic [ref=e235]: Normaler Preis
+                  - generic [ref=e236]: 315€
+        - listitem [ref=e237]:
+          - generic [ref=e239]:
+            - img "Blue Sea" [ref=e243]
+            - generic [ref=e246]:
+              - heading "Blue Sea" [level=3] [ref=e247]:
+                - link "Blue Sea" [ref=e248] [cursor=pointer]:
+                  - /url: /products/susanne-linz-blue-sea
+              - generic [ref=e249]:
+                - generic [ref=e250]: "Anbieter:"
+                - generic [ref=e251]: Susanne Linz
+                - generic [ref=e254]:
+                  - generic [ref=e255]: Normaler Preis
+                  - generic [ref=e256]: 315€
+        - listitem [ref=e257]:
+          - generic [ref=e259]:
+            - img "Bubble Gum" [ref=e263]
+            - generic [ref=e266]:
+              - heading "Bubble Gum" [level=3] [ref=e267]:
+                - link "Bubble Gum" [ref=e268] [cursor=pointer]:
+                  - /url: /products/kat-vandal-bubble-gum
+              - generic [ref=e269]:
+                - generic [ref=e270]: "Anbieter:"
+                - generic [ref=e271]: Kat Vandal
+                - generic [ref=e274]:
+                  - generic [ref=e275]: Normaler Preis
+                  - generic [ref=e276]: 3.300€
+        - listitem [ref=e277]:
+          - generic [ref=e279]:
+            - img "Coconut Octopus" [ref=e283]
+            - generic [ref=e286]:
+              - heading "Coconut Octopus" [level=3] [ref=e287]:
+                - link "Coconut Octopus" [ref=e288] [cursor=pointer]:
+                  - /url: /products/julia-barnes-coconut-octopus
+              - generic [ref=e289]:
+                - generic [ref=e290]: "Anbieter:"
+                - generic [ref=e291]: Julia Barnes
+                - generic [ref=e294]:
+                  - generic [ref=e295]: Normaler Preis
+                  - generic [ref=e296]: 700€
+      - link "Alle Produkte in der Kollektion Produkte anzeigen" [ref=e298] [cursor=pointer]:
+        - /url: /collections/all
+        - text: Alle anzeigen
+    - list [ref=e303]:
+      - listitem [ref=e304]:
+        - generic [ref=e306]:
+          - generic [ref=e307]:
+            - heading "Werke kaufen Kunst als Statement" [level=3] [ref=e308]:
+              - paragraph [ref=e309]: Werke kaufen
+              - paragraph [ref=e310]: Kunst als Statement
+            - img [ref=e312]
+          - paragraph [ref=e316]: Jedes Werk in unserer Galerie erzählt eine Geschichte - von Widerstand, Empowerment und neuen Perspektiven. Wenn ein Kunstwerk Sie berührt und Sie es erwerben möchten, sprechen Sie uns an! Wir beraten Sie gerne persönlich zu den verfügbaren Arbeiten, Preisen und den Hintergründen der KünstlerInnen.Mit dem Kauf eines Werkes unterstützen Sie nicht nur die Kunst- schaffenden, sondern tragen auch aktiv dazu bei, feministische, nachhaltige und aktivistische Kunst weiter in die Welt zu tragen. Lassen Sie sich inspirieren und nehmen Sie ein Stück dieser Bewegung mit nach Hause.
+      - listitem [ref=e317]:
+        - generic [ref=e319]:
+          - generic [ref=e320]:
+            - heading "Versandinformationen sicher und nachhaltig" [level=3] [ref=e321]:
+              - paragraph [ref=e322]: Versandinformationen
+              - paragraph [ref=e323]: sicher und nachhaltig
+            - img [ref=e325]
+          - paragraph [ref=e329]:
+            - strong [ref=e330]: "Hinweis: Aktuell können Sie im Shop nur die Abholung der Werke in unserer Galerie in Berlin-Zehlendorf auswählen. Sollten Sie eine Zustellung wünschen, ersuchen wir um Kontaktaufnahme unter alexandra.mann@thegalleryofthings.com, um alles Weitere zu klären. Aufgrund der neuen Verpackungsverordnung (PPWR) ist im Moment leider nur die Lieferung nach Deutschland und Österreich möglich."
+            - text: Wir legen großen Wert darauf, dass jedes Kunstwerk sicher und nachhaltig bei Ihnen ankommt. Unsere Verpackungsmaterialien sind umweltfreundlich/ recycelt, und der Versand erfolgt in Zusammenarbeit mit verantwortungsbewussten Logistikpartnern.Nationaler & Internationaler Versand möglich. Kunstgerechte Verpackung für maximale Sicherheit. Klimafreundlicher Transport, wo immer es machbar ist. Falls Sie besondere Wünsche zum Versand oder zur Abholung haben, finden wir gemeinsam eine passende Lösung!
+    - heading "Noch Fragen? Ich berate Sie gerne" [level=2] [ref=e336]
+    - generic [ref=e338]:
+      - generic [ref=e339]:
+        - generic [ref=e341] [cursor=pointer]:
+          - strong [ref=e342]: KONTAKT
+          - text: zum Vernetzen und Kunstwerke anfragen
+        - generic [ref=e344]: Alexandra Mann, Galeristin hinter The Gallery of Things
+      - generic [ref=e345]:
+        - link "ALLE INFOS zur Galerie" [ref=e346] [cursor=pointer]:
+          - /url: /pages/uber
+          - generic [ref=e347]:
+            - strong [ref=e348]: ALLE INFOS
+            - text: zur Galerie
+        - generic [ref=e350]: Die Galerie in Berlin Zehlendorf
+  - generic [ref=e353]:
+    - heading "Neues aus dem TGOT-Shop erfahren" [level=2] [ref=e354]
+    - paragraph [ref=e356]: Wir informieren Sie in unserem Newsletter regelmäßig über neue Ausstellungen, Werke und exklusive Angebote.
+    - generic [ref=e360]:
+      - textbox "E-Mail" [ref=e361]
+      - generic: E-Mail
+      - button "Abonnieren" [ref=e362] [cursor=pointer]:
+        - img [ref=e364]
+    - button "Vertrag widerrufen" [ref=e370] [cursor=pointer]
+  - contentinfo [ref=e372]:
+    - generic [ref=e373]:
+      - generic [ref=e379]:
+        - generic [ref=e380]: The Gallery of Things
+        - generic [ref=e381]:
+          - paragraph [ref=e382]: Alexandra Mann M.A.
+          - paragraph [ref=e383]: Potsdamer Str. 52-54
+          - paragraph [ref=e384]: Ecke Teltower Damm 2
+          - paragraph [ref=e385]: 14163 Berlin Zehlendorf
+        - list [ref=e386]:
+          - listitem [ref=e387]:
+            - link "Zur TGOT-Webseite" [ref=e388] [cursor=pointer]:
+              - /url: https://thegalleryofthings.com/
+          - listitem [ref=e389]:
+            - link "@_thegalleryofthings_" [ref=e390] [cursor=pointer]:
+              - /url: https://www.instagram.com/_thegalleryofthings_/
+          - listitem [ref=e391]:
+            - link "alexandra.mann@thegalleryofthings.com" [ref=e392] [cursor=pointer]:
+              - /url: mailto:alexandra.mann@thegalleryofthings.com
+          - listitem [ref=e393]:
+            - 'link "Tel.: +49 151 61026532" [ref=e394] [cursor=pointer]':
+              - /url: tel:+4915161026532
+      - button "In Shop folgen" [ref=e402] [cursor=pointer]:
+        - img [ref=e405]
+        - generic [ref=e407]:
+          - text: In
+          - img "Shop" [ref=e408]
+          - text: folgen
+    - generic [ref=e410]:
+      - generic [ref=e413]:
+        - generic [ref=e414]: Zahlungsmethoden
+        - list [ref=e415]:
+          - listitem [ref=e416]:
+            - img "American Express" [ref=e417]
+          - listitem [ref=e422]:
+            - img "Apple Pay" [ref=e423]
+          - listitem [ref=e434]:
+            - img "Google Pay" [ref=e435]
+          - listitem [ref=e443]:
+            - img "Klarna" [ref=e444]
+          - listitem [ref=e448]:
+            - img "Maestro" [ref=e449]
+          - listitem [ref=e455]:
+            - img "Mastercard" [ref=e456]
+          - listitem [ref=e463]:
+            - img "PayPal" [ref=e464]
+          - listitem [ref=e470]:
+            - img "Shop Pay" [ref=e471]
+          - listitem [ref=e475]:
+            - img "Union Pay" [ref=e476]
+          - listitem [ref=e482]:
+            - img "Visa" [ref=e483]
+      - generic [ref=e489]:
+        - generic [ref=e490]:
+          - text: © 2026,
+          - link "the gallery of things" [ref=e491] [cursor=pointer]:
+            - /url: /
+        - text: Powered by Shopify
+        - list [ref=e492]:
+          - listitem [ref=e493]:
+            - text: ·
+            - link "Datenschutzerklärung" [ref=e495] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e496]:
+            - text: ·
+            - link "AGB" [ref=e498] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e499]:
+            - text: ·
+            - link "Impressum" [ref=e501] [cursor=pointer]:
+              - /url: /policies/legal-notice
+          - listitem [ref=e502]:
+            - text: ·
+            - link "Kontaktinformationen" [ref=e504] [cursor=pointer]:
+              - /url: /policies/contact-information
+          - listitem [ref=e505]:
+            - text: ·
+            - link "Widerrufsrecht" [ref=e507] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e508]:
+            - text: ·
+            - link "Cookie-Einstellungen" [ref=e510] [cursor=pointer]:
+              - /url: /policies/#shopifyReshowConsentBanner

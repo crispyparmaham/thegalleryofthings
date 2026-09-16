@@ -1112,14 +1112,16 @@ summary::-webkit-details-marker {
     width: calc(50% - var(--grid-mobile-horizontal-spacing) / 2);
   }
 
+  /* Kein Peek auf Mobile: zwei volle Karten, nur seitliche Ränder statt Peek-Streifen */
   .slider--tablet.grid--peek.grid--2-col-tablet-down .grid__item,
   .grid--peek .grid__item {
-    width: calc(50% - var(--grid-mobile-horizontal-spacing) - 3rem);
+    width: calc(50% - var(--grid-mobile-horizontal-spacing) / 2 - 1.5rem);
   }
 
+  /* Kein Peek auf Mobile: eine volle Karte pro Wischansicht (1.5rem Rand links/rechts) */
   .slider--tablet.grid--peek.grid--1-col-tablet-down .grid__item,
   .slider--mobile.grid--peek.grid--1-col-tablet-down .grid__item {
-    width: calc(100% - var(--grid-mobile-horizontal-spacing) - 3rem);
+    width: calc(100% - 3rem);
   }
 }
 

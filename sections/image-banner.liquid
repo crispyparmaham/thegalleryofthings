@@ -2,13 +2,25 @@
 
 {%- if section.settings.image_height == 'adapt' and section.settings.image != blank -%}
   {%- style -%}
+    /* Mobile: do not adapt to the (wide) desktop aspect ratio, use a fixed
+       header height and let the image fill it (cover / crop) instead of
+       showing the full image with empty bands above and below. */
     @media screen and (max-width: 749px) {
-      #Banner-{{ section.id }}::before,
-      #Banner-{{ section.id }} .banner__media::before,
-      #Banner-{{ section.id }}:not(.banner--mobile-bottom) .banner__content::before {
-        padding-bottom: {{ 1 | divided_by: section.settings.image.aspect_ratio | times: 100 }}%;
-        content: '';
-        display: block;
+      #Banner-{{ section.id }} {
+        min-height: 34rem;
+      }
+
+      #Banner-{{ section.id }} .banner__media {
+        position: absolute;
+        height: 100%;
+      }
+
+      /* base.css lets `.media > *:not(...)` (0,3,0) win with object-fit: contain,
+         which letterboxes the image once the banner height no longer matches the
+         image aspect ratio. Force cover via the id selector (1,1,1) so the image
+         fills the fixed mobile height and crops instead of leaving bands. */
+      #Banner-{{ section.id }} .banner__media > img {
+        object-fit: cover;
       }
     }
 

@@ -1,0 +1,371 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e6]:
+        - navigation [ref=e7]
+        - link [ref=e14] [cursor=pointer]:
+          - /url: https://www.instagram.com/_thegalleryofthings_/
+        - navigation [ref=e15]:
+          - list [ref=e17]:
+            - listitem [ref=e18]:
+              - link "DE" [ref=e19] [cursor=pointer]:
+                - /url: https://thegalleryofthings.com/de/
+                - generic "DE" [ref=e20]
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading "Ausstellungen" [level=2] [ref=e35]
+          - generic [ref=e36]:
+            - button "Aktuell" [ref=e37] [cursor=pointer]
+            - button "Demnächst" [ref=e38] [cursor=pointer]
+            - button "Vergangen" [ref=e39] [cursor=pointer]
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - group "1 / 5" [ref=e46]:
+                - link [ref=e47] [cursor=pointer]:
+                  - /url: https://thegalleryofthings.com/app/uploads/2026/08/White-Handwritten-Love-on-Black-Background-Square-Pillow.jpg
+              - group "2 / 5" [ref=e49]:
+                - link [ref=e50] [cursor=pointer]:
+                  - /url: https://thegalleryofthings.com/app/uploads/2026/08/Kousenband.jpg
+              - group "3 / 5" [ref=e52]:
+                - link [ref=e53] [cursor=pointer]:
+                  - /url: https://thegalleryofthings.com/app/uploads/2026/08/Into-myself-quadratisch-Simone-Westphal-final-2024-Wolle-.jpg
+              - group "4 / 5" [ref=e55]:
+                - link [ref=e56] [cursor=pointer]:
+                  - /url: https://thegalleryofthings.com/app/uploads/2026/08/Elegien-im-Perlenlicht-2025-Oelauf-Lwd-50x60-cm_k.jpg
+              - group "5 / 5" [ref=e58]:
+                - link [ref=e59] [cursor=pointer]:
+                  - /url: https://thegalleryofthings.com/app/uploads/2026/08/Nofretete-vor-grauer-Wand-3-komprimiert_.jpg
+            - generic [ref=e61]:
+              - button "Nächste Folie" [ref=e62] [cursor=pointer]
+              - button "Vorheriges Dia" [disabled]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - generic [ref=e65]: Evelin Daus & Simone Westphal
+              - generic [ref=e66]: Zeitlose Versionen
+            - generic [ref=e67]:
+              - generic [ref=e68]: "Über:"
+              - generic [ref=e69]:
+                - paragraph [ref=e70]:
+                  - strong [ref=e71]: Zwei Werkgruppen – ein Blick auf Zeit, der nicht linear denkt, sondern Schichten offenlegt.
+                - paragraph [ref=e72]
+                - paragraph [ref=e73]:
+                  - text: In
+                  - strong [ref=e74]: Evelin Daus'
+                  - text: ikonischer Malerei begegnen sich Menschen und Tiere, persönliche Erinnerungen und kulturelle Bildgeschichte in Welten, in denen Vergangenheit und Gegenwart gleichzeitig wirksam werden. Historische Motive erscheinen nicht als Zitat, sondern werden Teil einer neu geschaffenen Bildwirklichkeit. "Elegie für Dona Maria" öffnet eine persönliche Erinnerung zu einer Betrachtung über Alter, Würde und Zugehörigkeit. "Jenseits aller Welten" bringt Mensch und Tier ohne feste Rangordnung zusammen – als eigenständige Gegenüber.
+                - paragraph [ref=e75]
+                - paragraph [ref=e76]:
+                  - text: In
+                  - strong [ref=e77]: Simone Westphal
+                  - text: "Filzskulpturen wird Zeit zur offenen Chronologie. Weibliche Ikonen wie Jeanne d’Arc oder Frida Kahlo erscheinen als filigrane Porträtskulpturen aus Wolle. Im Zentrum: Nofretete – nicht klassischen-statisch, sondern als Anführerin der \"Nofretete and the Avantgarde-Rebels\", die im 20er-Jahre Badeanzug mit Adidas-Streifen durch die Epochen schreitet. Als Gegenpol: lichtdurchflutete Chimären aus weißer Wolle, zwischen Mythos und Imagination."
+                - paragraph [ref=e78]
+                - paragraph [ref=e79]: "Zwei Künstlerinnen, zwei Materialien, zwei Werksprachen, aber dasselbe Zeitverständnis: Die Geschichte ist nicht abgeschlossen, nie abgeschlossen. Sie lebt weiter, wird angeeignet, neu erzählt."
+            - generic [ref=e80]:
+              - generic [ref=e81]: "Datum:"
+              - generic [ref=e82]: 12. September 2026
+              - text: –
+              - generic [ref=e83]: 25. September 2026
+            - generic [ref=e84]:
+              - generic [ref=e85]: "Events:"
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - paragraph [ref=e89]: Opening
+                  - paragraph [ref=e91]: Samstag, 12. September, 18 bis 21 Uhr
+                - generic [ref=e92]:
+                  - paragraph [ref=e94]: Öffnungszeiten (Änderungen vorbehalten)
+                  - generic [ref=e95]:
+                    - paragraph [ref=e96]: Montag, 14. September, 16 bis 18 Uhr
+                    - paragraph [ref=e97]: Donnerstag, 17. September, 11 bis 14 Uhr
+                    - paragraph [ref=e98]: Freitag, 18. September, 16 bis 18 Uhr
+                    - paragraph [ref=e99]: Samstag, 19. September, 10 bis 13 Uhr
+                    - paragraph [ref=e100]
+                    - paragraph [ref=e101]: Montag, 21. September, 16 bis 18 Uhr
+                    - paragraph [ref=e102]: Dienstag, 22. September, 11 bis 14 Uhr
+                    - paragraph [ref=e103]: Donnerstag, 24. September, 11 bis 14 Uhr
+                    - paragraph [ref=e104]
+                    - paragraph [ref=e105]
+                - generic [ref=e106]:
+                  - paragraph [ref=e108]: Closing
+                  - paragraph [ref=e110]: Freitag, 25. September, 18 bis 20 Uhr
+      - generic [ref=e114]:
+        - heading "Veranstaltungen" [level=2] [ref=e117]
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - generic [ref=e125]: "After-Work-Konzert: The Souly Bird"
+            - generic [ref=e126]: The Gallery of Things
+          - generic [ref=e127]:
+            - generic [ref=e128]: "Datum:"
+            - generic [ref=e129]: 04.11.2026
+          - generic [ref=e130]:
+            - generic [ref=e131]: "Infos:"
+            - generic [ref=e132]:
+              - paragraph [ref=e133]:
+                - text: "Wieder einmal öffnet unsere Galerie ihre Türen für eine wahrhaft großartige Veranstaltung:"
+                - text: Für einen Abend,
+                - strong [ref=e134]: Der Souly-Vogel
+                - text: wird die bildende Kunst von Daniela Luschin musikalisch untermalen – mit Instrumental- und Gesangsdarbietungen!
+              - paragraph [ref=e135]
+              - paragraph [ref=e136]:
+                - emphasis [ref=e137]: "Einlass: 18:00 Uhr / Konzertbeginn: 18:30 Uhr"
+                - emphasis [ref=e138]:
+                  - text: "Tickets über Eventfrog:"
+                  - link "https://eventfrog.de/de/p/konzerte/singer-songwriter/the-souly-bird-after-work-concert-7502637814183366136.html" [ref=e139] [cursor=pointer]:
+                    - /url: https://eventfrog.de/de/p/konzerte/singer-songwriter/the-souly-bird-after-work-concert-7502637814183366136.html
+              - paragraph [ref=e140]
+              - paragraph [ref=e141]: Wir freuen uns darauf, Sie zu einem fantastischen After-Work-Konzert mit „The Souly Bird“ und einem Bio- und veganen Snackbuffet von Kernvoll Catering begrüßen zu dürfen.
+              - paragraph [ref=e142]: ________________________________________
+              - paragraph [ref=e143]
+              - paragraph [ref=e144]:
+                - emphasis [ref=e145]: Die Künstlerin Franziska Jebens – bekannt unter ihrem Künstlernamen „The Souly Bird“ – verbrachte viele Jahre ihrer Kindheit in Angola, gefolgt von mehreren Jahren in Benin und Ghana, wo die lokale Musikszene ihren eigenen Musikstil tiefgreifend prägte. Seit 2023 hat sie eine beeindruckende Anzahl von Alben, EPs und Singles veröffentlicht. Seit 2025 gibt sie vielfältige Konzerte in Berlin, stets angetrieben von ihrer lebhaften, leidenschaftlichen Liebe zur Musik.
+              - paragraph [ref=e146]
+              - paragraph [ref=e147]:
+                - emphasis [ref=e148]: "Zu ihren bekanntesten Liedern gehören:"
+              - paragraph [ref=e149]:
+                - emphasis [ref=e150]: "* Kofi Kinaata, „The Souly Bird“ – „Grateful“"
+              - paragraph [ref=e151]:
+                - emphasis [ref=e152]: "* The Souly Bird, Abochi – EP \"Berlin to Accra\""
+              - paragraph [ref=e153]
+              - paragraph [ref=e154]:
+                - emphasis [ref=e155]: Ihr neuester Song, "Lichterfelde", erschien im April 2026 – eine Liebeserklärung an ihre neue Heimat Berlin.
+              - paragraph [ref=e156]
+              - paragraph [ref=e157]:
+                - emphasis [ref=e158]: Der Reiz ihrer Auftritte liegt in der authentischen Vertrautheit und der emotionalen Wärme, die sie ausstrahlt. Soulys fesselnde Natürlichkeit und ihr unverwechselbarer Charme machen jedes Konzert zu einem "Abend unter Freunden"."
+              - paragraph [ref=e159]
+              - paragraph [ref=e160]:
+                - emphasis [ref=e161]: "(Text: The Souly Bird / Franziska Jebens)"
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - heading "Jahres Motto" [level=2] [ref=e168]:
+            - text: Jahres
+            - text: Motto
+          - generic [ref=e169]:
+            - button "2025" [ref=e170] [cursor=pointer]
+            - button "2026" [ref=e171] [cursor=pointer]
+        - generic [ref=e174]:
+          - group "1 / 1" [ref=e178]:
+            - link [ref=e179] [cursor=pointer]:
+              - /url: https://thegalleryofthings.com/app/uploads/2026/02/708537478_17932317363274855_6351838244150374398_n.jpg
+          - generic [ref=e181]:
+            - generic [ref=e183]: Many voices. One echo of art.
+            - generic [ref=e184]:
+              - generic [ref=e185]: "Über:"
+              - generic [ref=e186]:
+                - paragraph [ref=e187]:
+                  - text: _Was bleibt, wenn viele sprechen?
+                  - text: Ein Nachhall. Ein Echo. Etwas, das größer ist als die Summe aller Stimmen.
+                - paragraph [ref=e188]: _In diesem Jahr folgen wir keiner einzigen Erzählung – wir folgen vielen.
+                - paragraph [ref=e189]:
+                  - text: Künstler*innen, die aus unterschiedlichen Welten kommen, unterschiedliche Sprachen sprechen, unterschiedliche Erfahrungen in die Welt stellen.
+                  - text: "Einzeln. Nacheinander. Und doch miteinander verbunden durch das, was Kunst immer schon getan hat: einen Raum zu schaffen, in dem Stimmen gehört werden, die sonst ungehört bleiben."
+                - paragraph [ref=e190]:
+                  - text: "\"Many voices. One echo of art.\" ist kein Gruppenruf – es ist ein Programm. Über das gesamte Jahr verteilen sich Einzelausstellungen, die jeweils für sich stehen und doch aufeinander antworten. Denn Kunst ist kein Monolog. Sie ist ein Gespräch – über Generationen, Grenzen und Gewissheiten hinweg. Jede Ausstellung bringt eine neue Stimme in den Raum. Was bleibt, ist der Widerhall."
+                  - text: "Wir glauben fest daran: Je mehr Perspektiven sprechen, desto tiefer das Echo. Begleitet uns durch ein Jahr, das zeigt, wie viel Kraft in der Vielheit liegt – und wie sehr Kunst dann wirkt, wenn sie nicht vereinzelt, sondern Teil eines größeren Klangs ist."
+            - generic [ref=e191]:
+              - generic [ref=e192]: "Datum:"
+              - generic [ref=e193]: 1. Januar 2026
+              - text: –
+              - generic [ref=e194]: 31. Dezember 2026
+            - generic [ref=e195]:
+              - generic [ref=e196]: "Events:"
+              - generic [ref=e198]:
+                - paragraph [ref=e200]: Affordable Art Fair Berlin
+                - paragraph [ref=e202]: 16 - 19 April 2026
+      - generic [ref=e205]:
+        - heading "Künstler*innen" [level=2] [ref=e208]
+        - generic [ref=e209]:
+          - img "Evelin Daus" [ref=e211]
+          - generic [ref=e212]:
+            - generic [ref=e213]:
+              - heading "Evelin Daus" [level=3] [ref=e215] [cursor=pointer]
+              - heading "Simone Westphal" [level=3] [ref=e217] [cursor=pointer]
+              - heading "vonwunderfitz – Annette von Ulardt" [level=3] [ref=e219] [cursor=pointer]
+              - heading "Anne Eck" [level=3] [ref=e221] [cursor=pointer]
+              - heading "Nicola Heim" [level=3] [ref=e223] [cursor=pointer]
+              - heading "Katrin Leuchtgelb" [level=3] [ref=e225] [cursor=pointer]
+              - heading "Ines Striesow-Ganzberger" [level=3] [ref=e227] [cursor=pointer]
+              - heading "Ute Tervooren" [level=3] [ref=e229] [cursor=pointer]
+              - heading "Antonia van Gallenstein" [level=3] [ref=e231] [cursor=pointer]
+              - heading "Oliver R. Meschnig" [level=3] [ref=e233] [cursor=pointer]
+              - heading "Heather M. Schmaedeke" [level=3] [ref=e235] [cursor=pointer]
+              - heading "Julia Barnes" [level=3] [ref=e237] [cursor=pointer]
+              - heading "Sandrine Guyat" [level=3] [ref=e239] [cursor=pointer]
+              - heading "Lorelay von Sinoh" [level=3] [ref=e241] [cursor=pointer]
+              - heading "Daniela Luschin" [level=3] [ref=e243] [cursor=pointer]
+              - heading "Beaukova" [level=3] [ref=e245] [cursor=pointer]
+              - heading "Dorothea Böttger" [level=3] [ref=e247] [cursor=pointer]
+              - heading "Kat Vandal" [level=3] [ref=e249] [cursor=pointer]
+              - heading "Susanne Linz" [level=3] [ref=e251] [cursor=pointer]
+              - heading "Anna Steinhäusler" [level=3] [ref=e253] [cursor=pointer]
+              - heading "Smilte Svilpaite" [level=3] [ref=e255] [cursor=pointer]
+            - generic [ref=e256]:
+              - generic [ref=e257]: "Infos:"
+              - generic [ref=e259]: Die Künstlerin Evelin Daus wuchs in Hannover auf und schloss ihre Schulausbildung zunächst in Lissabon (auf Portugiesisch) und später in Kiel (auf Deutsch) ab. Sie studierte Kunst an der renommierten Nationalen Universität von Mexiko (UNAM) in Mexiko-Stadt. In Berlin schloss sie ihr Architekturstudium ab und führte 30 Jahre lang ihr eigenes Architekturbüro. Fünf Jahre lang widmete sie sich intensiv der Malerei an der Akademie für Malerei in Berlin und entwickelte dabei ihren eigenen künstlerischen Stil. Diese Zeit schloss sie als Meisterschülerin von Ute Wöllmann ab. Ihre Reisen und Aufenthalte in verschiedenen Ländern haben ihre künstlerische Entwicklung maßgeblich geprägt. Evelin Daus ist Mitglied bei GEDOK Niedersachsen-Hannover, GEDOK Berlin und BBK Berlin.
+      - generic [ref=e263]:
+        - heading "Blog" [level=2] [ref=e266]
+        - generic [ref=e269]:
+          - generic [ref=e270]:
+            - link [ref=e271] [cursor=pointer]:
+              - /url: https://thegalleryofthings.com/de/inspiration-what-a-painting-in-a-berlin-gallery-can-spark/
+            - generic [ref=e273]:
+              - generic [ref=e274]: 23. Juni 2026
+              - link "mehr lesen" [ref=e275] [cursor=pointer]:
+                - /url: https://thegalleryofthings.com/de/inspiration-what-a-painting-in-a-berlin-gallery-can-spark/
+            - generic [ref=e276]:
+              - 'link "Inspiration: Was ein Gemälde in einer Berliner Galerie auslösen kann" [ref=e277] [cursor=pointer]':
+                - /url: https://thegalleryofthings.com/de/inspiration-what-a-painting-in-a-berlin-gallery-can-spark/
+              - paragraph [ref=e278]: Kunst inspiriert. Das ist keine neue Erkenntnis, aber manchmal drängt sich diese Wahrheit einem so unmittelbar und persönlich auf, dass man….
+          - generic [ref=e279]:
+            - link [ref=e280] [cursor=pointer]:
+              - /url: https://thegalleryofthings.com/de/affordable_art_fair_2026_review/
+            - generic [ref=e282]:
+              - generic [ref=e283]: 20. Mai 2026
+              - link "mehr lesen" [ref=e284] [cursor=pointer]:
+                - /url: https://thegalleryofthings.com/de/affordable_art_fair_2026_review/
+            - generic [ref=e285]:
+              - link "Affordable Art Fair Berlin 2026 - Ein Rückblick auf ein spannendes Messewochenende" [ref=e286] [cursor=pointer]:
+                - /url: https://thegalleryofthings.com/de/affordable_art_fair_2026_review/
+              - paragraph [ref=e287]: Wer eine Kunstgalerie in Berlin sucht, die Kunst wirklich für jedermann zugänglich macht, wird sofort verstehen, warum das...
+      - generic [ref=e289]:
+        - heading "Die Galerie" [level=2] [ref=e290]
+        - generic [ref=e291]:
+          - generic [ref=e292]:
+            - generic [ref=e296]:
+              - text: _art
+              - text: _sustainability
+              - text: _togetherness
+            - generic [ref=e298]:
+              - generic [ref=e299]:
+                - group "6 / 6" [ref=e300]:
+                  - link [ref=e301] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/12/09_Isabell-Kessler_Alexandra_Mann_web_0111.jpg
+                - group "1 / 6" [ref=e303]:
+                  - link [ref=e304] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/11/241113_GalleryOfThings_0125_klein-2.jpg
+                - group "2 / 6" [ref=e306]:
+                  - link [ref=e307] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/11/241113_GalleryOfThings_0012_klein-1.jpg
+                - group "3 / 6" [ref=e309]:
+                  - link [ref=e310] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/12/40_Isabell-Kessler_Alexandra_Mann_web_0516-e1733233194117.jpg
+                - group "4 / 6" [ref=e312]:
+                  - link [ref=e313] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/11/tgot-header-test.jpg
+                - group "5 / 6" [ref=e315]:
+                  - link [ref=e316] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/12/38_Isabell-Kessler_Alexandra_Mann_web_0468-e1733233280801.jpg
+                - group "6 / 6" [ref=e318]:
+                  - link [ref=e319] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/12/09_Isabell-Kessler_Alexandra_Mann_web_0111.jpg
+                - group "1 / 6" [ref=e321]:
+                  - link [ref=e322] [cursor=pointer]:
+                    - /url: https://thegalleryofthings.com/app/uploads/2024/11/241113_GalleryOfThings_0125_klein-2.jpg
+              - generic [ref=e324]:
+                - button "Nächste Folie" [ref=e325] [cursor=pointer]
+                - button "Vorheriges Dia" [ref=e326] [cursor=pointer]
+          - generic [ref=e327]:
+            - heading "Alexandra Mann und The Gallery of Things" [level=3] [ref=e328]
+            - generic [ref=e329]:
+              - generic [ref=e330]:
+                - generic [ref=e331]: "Über:"
+                - generic [ref=e332]:
+                  - generic [ref=e333]: Hallo, ich bin Alexandra Mann M.A., die leidenschaftliche Galeristin hinter The Gallery of Things, die sich feministischer, aktivistischer und nachhaltiger Kunst widmet.
+                  - generic [ref=e334]:
+                    - text: The Gallery of Things ist nicht nur ein traditioneller Ausstellungsraum, sondern ein einladender Ort, an dem Kunst und Leben aufeinandertreffen. Das Angebot umfasst neben bildender Kunst wie Gemälden und Skulpturen auch andere Kunstformen wie Literatur, Tanz und Theater.
+                    - text: Unter dem Motto "Giving Art a Space" wollte ich einen Ort schaffen, der sich wie ein Wohnzimmer anfühlt, um eine Umgebung zu schaffen, in der sich jeder – ob erfahrener Kunstliebhaber oder Neuling – willkommen und zu Hause fühlen kann. Indem ich präsent und ansprechbar bin, möchte ich jeden dazu einladen, Fragen zu stellen, zu forschen und sich auf offene und sinnvolle Weise mit der Kunst auseinanderzusetzen.
+                    - text: "Das Ziel ist einfach: einen lebendigen Raum zu schaffen, in dem Freude, Neugier, Integration und Gemeinschaft zusammenkommen und gedeihen."
+              - generic [ref=e335]:
+                - generic [ref=e336]: "Auf ein Wort:"
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - generic [ref=e339]: KONTAKT
+                    - text: zum Vernetzen
+                    - text: oder Kunstwerke anfragen
+                  - generic [ref=e340]:
+                    - link "WhatsApp" [ref=e341] [cursor=pointer]:
+                      - /url: https://wa.me/4915161026532
+                      - img [ref=e343]
+                      - generic [ref=e345]: WhatsApp
+                    - link "E-Mail" [ref=e346] [cursor=pointer]:
+                      - /url: mailto:alexandra.mann@thegalleryofthings.com
+                      - img [ref=e348]
+                      - generic [ref=e350]: E-Mail
+                    - link "Telefon" [ref=e351] [cursor=pointer]:
+                      - /url: tel:+4915161026532
+                      - img [ref=e353]
+                      - generic [ref=e355]: Telefon
+  - contentinfo [ref=e356]:
+    - generic [ref=e358]:
+      - generic [ref=e359]:
+        - generic [ref=e360]: The Gallery of Things
+        - generic [ref=e362]:
+          - text: Alexandra Mann M.A.
+          - text: Potsdamer Str. 52-54
+          - text: Ecke Teltower Damm 2
+          - text: 14163 Berlin Zehlendorf
+          - text: "@_thegalleryofthings_"
+          - text: alexandra.mann@thegalleryofthings.com
+          - text: "Tel.:"
+          - link "+49 151 61026532" [ref=e363] [cursor=pointer]:
+            - /url: tel:+4915161026532
+        - generic [ref=e364]:
+          - link "Impressum" [ref=e365] [cursor=pointer]:
+            - /url: /impressum
+          - link "Datenschutz" [ref=e366] [cursor=pointer]:
+            - /url: /datenschutz
+      - link [ref=e370] [cursor=pointer]:
+        - /url: "#top"
+        - img [ref=e372]
+  - generic [ref=e374]:
+    - img [ref=e376] [cursor=pointer]
+    - generic [ref=e378]:
+      - generic [ref=e379]: _Stay inspired
+      - generic [ref=e380]: subscribe today
+      - generic [ref=e381]: Bald gibt es aufregende Neuigkeiten aus meiner Galerie! Einblicke in (m)einen Treffpunkt aus Kunst und Leben, Künstler*innen, Vernissagen und kreative Inspirationen erwarten dich.
+      - group "Newsletter Anmeldung" [ref=e385]:
+        - generic: Newsletter Anmeldung
+        - generic [ref=e387]:
+          - textbox "Vorname" [ref=e391]
+          - textbox "Nachname" [ref=e395]
+        - textbox "E-Mail" [ref=e398]:
+          - /placeholder: E-Mail Adresse
+        - generic [ref=e403] [cursor=pointer]: Ich bin damit einverstanden, dass die The Gallery of Things mir Einladungen und Informationen und Neuigkeiten über ihre Aktivitäten als Newsletter per E-Mail zusendet.
+        - generic [ref=e405]:
+          - paragraph [ref=e406]:
+            - strong [ref=e407]: "Wichtige Informationen:"
+          - paragraph [ref=e408]:
+            - text: Sie können unseren Newsletter jederzeit und kostenlos abbestellen. Wir verwenden Ihre Daten nur für den Versand des Newsletters und geben sie nicht an Dritte weiter. Weitere Informationen über den Umfang der Datenverarbeitung und Ihr Widerrufsrecht finden Sie in unserem
+            - link "Datenschutzbestimmungen." [ref=e409] [cursor=pointer]:
+              - /url: /datenschutz
+        - iframe [ref=e414]:
+          - generic [ref=f2e2] [cursor=pointer]:
+            - checkbox "„Ich bin ein Mensch“, wählen Sie diese Option, um die Herausforderung auszulösen oder sie zu umgehen, wenn Sie ein Barrierefreiheits-Cookie haben" [ref=f2e7]
+            - generic [ref=f2e11]: Ich bin ein Mensch
+            - generic [ref=f2e12]:
+              - generic "hCaptcha" [ref=f2e13]:
+                - button "hCaptcha-Logo, öffnet neues Fenster mit weiteren Informationen" [ref=f2e14]:
+                  - img [ref=f2e16]
+              - generic [ref=f2e78]:
+                - link "hCaptcha-Datenschutzrichtlinie (wird in einem neuen Tab geöffnet)" [ref=f2e79]:
+                  - /url: https://hcaptcha.com/privacy?ref=thegalleryofthings.com&utm_campaign=093ab522-50c0-4880-8168-11bc2ec4fdc2&utm_medium=checkbox&hl=de
+                  - text: Privatsphäre
+                - text: "-"
+                - link "hCaptcha Nutzungsbedingungen (wird in einem neuen Tab geöffnet)" [ref=f2e80]:
+                  - /url: https://hcaptcha.com/terms?ref=thegalleryofthings.com&utm_campaign=093ab522-50c0-4880-8168-11bc2ec4fdc2&utm_medium=checkbox&hl=de
+                  - text: Bedingungen
+              - generic:
+                - img "Marke"
+        - button "Anmelden" [ref=e416] [cursor=pointer]
+  - link "News" [ref=e417] [cursor=pointer]:
+    - /url: "#open-news-modal"
+  - img:
+    - generic:
+      - generic "cross"
+  - text:                                                            
+  - generic [ref=e418]:
+    - button "Vorherige" [disabled] [ref=e419]
+    - generic [ref=e420]: 1 / 1
+    - button "Weiter" [disabled] [ref=e421]

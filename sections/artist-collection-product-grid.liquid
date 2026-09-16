@@ -47,6 +47,16 @@
 </div> {% endcomment %}
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }}">
   {%- assign artist_products = metaobject.products.value -%}
+  {%- if artist_products == blank or artist_products.size == 0 -%}
+    {% comment %} Keine Produkte zugeordnet: Empty-State ohne paginate (paginate würde bei leerem/nil-Wert einen Liquid-Fehler werfen) {% endcomment %}
+    <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
+      <div class="title-wrapper center">
+        <h2 class="title title--primary">
+          {{ 'sections.collection_template.empty' | t }}
+        </h2>
+      </div>
+    </div>
+  {%- else -%}
   {%- paginate artist_products by section.settings.products_per_page -%}
       {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
@@ -200,6 +210,7 @@
       </div>
     </div>
   {%- endpaginate -%}
+  {%- endif -%}
   {% if section.settings.image_shape == 'arch' %}
     {{ 'mask-arch.svg' | inline_asset_content }}
   {%- endif -%}
