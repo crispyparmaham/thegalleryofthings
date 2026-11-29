@@ -70,8 +70,9 @@
 }
 
 /* Product page text link */
+/* Product page: sits right below the buy button (product-form adds ~4rem below the button) */
 .eu-gw--link {
-  margin: 1.2rem 0 0;
+  margin: -1.6rem 0 2rem;
   font-size: 1.4rem;
 }
 
@@ -167,21 +168,41 @@
 
 .eu-gw__actions {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.4rem 1.6rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
 }
 
+/* Zoom control: icon + label, no underline, so it reads as an action and not as a second link */
 .eu-gw__zoom-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   padding: 0;
   border: 0;
   background: none;
   font: inherit;
   font-size: 1.4rem;
+  letter-spacing: inherit; /* buttons don't inherit the theme's letter-spacing by default */
   color: rgb(var(--color-foreground));
+  cursor: zoom-in;
+}
+
+.eu-gw__zoom-link .svg-wrapper {
+  display: inline-flex;
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.eu-gw__zoom-link svg {
+  width: 100%;
+  height: 100%;
+}
+
+.eu-gw__zoom-link:hover span:last-child,
+.eu-gw__zoom-link:focus-visible span:last-child {
   text-decoration: underline;
   text-underline-offset: 0.3rem;
-  cursor: pointer;
 }
 
 /* Large view */

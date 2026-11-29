@@ -114,6 +114,11 @@
     </div>
   {%- endif -%}
 
+  {%- comment -%} EU legal guarantee: link right below the buy button, not for event tickets (services) {%- endcomment -%}
+  {%- unless product.template_suffix == 'event' -%}
+    {% render 'eu-gewaehrleistung', style: 'link' %}
+  {%- endunless -%}
+
   {%- if show_pickup_availability -%}
     {{ 'component-pickup-availability.css' | asset_url | stylesheet_tag }}
 

@@ -78,8 +78,9 @@
             }}
           </button>
           <div class="eu-gw__actions">
-            <button type="button" class="eu-gw__zoom-link link" data-eu-gw-open="EuGwDialog" aria-haspopup="dialog">
-              {{- eu_zoom_label -}}
+            <button type="button" class="eu-gw__zoom-link" data-eu-gw-open="EuGwDialog" aria-haspopup="dialog">
+              <span class="svg-wrapper" aria-hidden="true">{{- 'icon-zoom.svg' | inline_asset_content -}}</span>
+              <span>{{- eu_zoom_label -}}</span>
             </button>
             {%- if eu_url != blank -%}
               <a href="{{ eu_url }}">{{ eu_label }}</a>
