@@ -37,6 +37,8 @@
         </cart-note>
       {%- endif -%}
 
+      {% render 'eu-gewaehrleistung', style: 'notice' %}
+
       <div class="cart__blocks">
         {% for block in section.blocks %}
           {%- case block.type -%}

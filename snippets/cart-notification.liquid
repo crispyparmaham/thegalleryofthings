@@ -39,15 +39,14 @@
         <a
           href="{{ routes.cart_url }}"
           id="cart-notification-button"
-          class="button button--secondary button--full-width"
+          class="button button--primary button--full-width cart-notification__cta"
         >
           {{- 'general.cart.view_empty_cart' | t -}}
         </a>
-        <form action="{{ routes.cart_url }}" method="post" id="cart-notification-form">
-          <button class="button button--primary button--full-width" name="checkout">
-            {{ 'sections.cart.checkout' | t }}
-          </button>
-        </form>
+        {% comment %}
+          No direct checkout from the notification: the EU notice on the legal guarantee
+          is shown on the cart page above the checkout button (snippet eu-gewaehrleistung).
+        {% endcomment %}
         <button type="button" class="link button-label">{{ 'general.continue_shopping' | t }}</button>
       </div>
     </div>

@@ -1,0 +1,131 @@
+{%- comment -%}
+  EU-Mitteilung zur gesetzlichen Gewährleistung (Durchführungsverordnung (EU) 2025/1960)
+
+  Grafik: Inhalte > Dateien, Dateiname "eu-gewaehrleistung-de.jpg" (optional zusätzlich "-en").
+  Unterseite: Seite mit Handle "gesetzliche-gewaehrleistung" und Template "eu-gewaehrleistung".
+  Ohne Grafik oder ohne Unterseite wird nichts ausgegeben (außer bei style 'full').
+
+  Aufruf:
+    {% render 'eu-gewaehrleistung', style: 'teaser' %}  EU-Emblem aus der Grafik + Text als Link zur Unterseite (Footer)
+    {% render 'eu-gewaehrleistung', style: 'link' %}    Textlink zur Unterseite (Produktseite)
+    {% render 'eu-gewaehrleistung', style: 'notice' %}  vollständige, lesbare Grafik + Link (Warenkorb)
+    {% render 'eu-gewaehrleistung', style: 'full' %}    Grafik in voller Größe (Unterseite)
+
+  Die Grafik selbst wird nicht verändert (farbig, keine Filter). Der Teaser zeigt nur das
+  Emblem als Verweis; die rechtlich maßgebliche Darstellung ist 'notice' bzw. 'full'.
+{%- endcomment -%}
+
+{%- liquid
+  assign eu_lang = request.locale.iso_code | slice: 0, 2 | downcase
+  assign eu_file = 'eu-gewaehrleistung-' | append: eu_lang | append: '.jpg'
+  assign eu_img = images[eu_file]
+  if eu_img == blank
+    assign eu_img = images['eu-gewaehrleistung-de.jpg']
+  endif
+
+  assign eu_page = pages['gesetzliche-gewaehrleistung']
+  assign eu_url = eu_page.url
+
+  if eu_lang == 'en'
+    assign eu_label = 'Information on the legal guarantee'
+    assign eu_alt = 'EU notice: legal guarantee of conformity of at least two years'
+    assign eu_teaser_title = 'Legal guarantee'
+    assign eu_teaser_sub = 'Your rights as a buyer'
+    assign eu_zoom_label = 'Enlarge graphic'
+  else
+    assign eu_label = 'Informationen zur gesetzlichen Gewährleistung'
+    assign eu_alt = 'EU-Mitteilung: mindestens zwei Jahre gesetzliche Gewährleistung'
+    assign eu_teaser_title = 'Gesetzliche Gewährleistung'
+    assign eu_teaser_sub = 'Ihre Rechte als Käufer*in'
+    assign eu_zoom_label = 'Grafik vergrößern'
+  endif
+
+  assign eu_style = style | default: 'link'
+-%}
+
+{{ 'component-eu-gewaehrleistung.css' | asset_url | stylesheet_tag }}
+
+{%- case eu_style -%}
+  {%- when 'teaser' -%}
+    {%- if eu_img != blank and eu_url != blank -%}
+      <a class="eu-gw eu-gw--teaser" href="{{ eu_url }}">
+        <span class="eu-gw__mark">
+          {{ eu_img | image_url: width: 480 | image_tag: alt: '', loading: 'lazy', widths: '240, 480', sizes: '212px' }}
+        </span>
+        <span class="eu-gw__txt">
+          <span class="eu-gw__title">{{ eu_teaser_title }}</span>
+          <span class="eu-gw__sub">{{ eu_teaser_sub }}</span>
+        </span>
+      </a>
+    {%- endif -%}
+
+  {%- when 'link' -%}
+    {%- if eu_url != blank -%}
+      <p class="eu-gw eu-gw--link"><a href="{{ eu_url }}">{{ eu_label }}</a></p>
+    {%- endif -%}
+
+  {%- when 'notice' -%}
+    {%- if eu_img != blank -%}
+      <div class="eu-gw eu-gw--notice">
+        <div class="eu-gw__inner">
+          <p class="eu-gw__kicker">{{ eu_teaser_sub }}</p>
+          <button type="button" class="eu-gw__zoom" data-eu-gw-open="EuGwDialog" aria-haspopup="dialog">
+            <span class="visually-hidden">{{ eu_zoom_label }}</span>
+            {{
+              eu_img
+              | image_url: width: 1240
+              | image_tag: alt: eu_alt, loading: 'lazy', widths: '600, 900, 1240', sizes: '(min-width: 750px) 420px, 100vw'
+            }}
+          </button>
+          <div class="eu-gw__actions">
+            <button type="button" class="eu-gw__zoom-link link" data-eu-gw-open="EuGwDialog" aria-haspopup="dialog">
+              {{- eu_zoom_label -}}
+            </button>
+            {%- if eu_url != blank -%}
+              <a href="{{ eu_url }}">{{ eu_label }}</a>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+
+      <dialog id="EuGwDialog" class="eu-gw-dialog" aria-label="{{ eu_alt | escape }}">
+        <button type="button" class="eu-gw-dialog__close" data-eu-gw-close aria-label="{{ 'accessibility.close' | t }}">
+          <span class="svg-wrapper">{{- 'tgot-icon-close.svg' | inline_asset_content -}}</span>
+        </button>
+        {{ eu_img | image_url: width: 1240 | image_tag: alt: eu_alt, loading: 'lazy', class: 'eu-gw-dialog__img' }}
+      </dialog>
+
+      <script>
+        (function () {
+          if (window.euGwDialogBound) return;
+          window.euGwDialogBound = true;
+          document.addEventListener('click', function (event) {
+            var opener = event.target.closest('[data-eu-gw-open]');
+            if (opener) {
+              // mobile shows the notice at full width already
+              if (window.matchMedia('(max-width: 749px)').matches) return;
+              var dialog = document.getElementById(opener.getAttribute('data-eu-gw-open'));
+              if (dialog && !dialog.open) dialog.showModal();
+              return;
+            }
+            var dialogEl = event.target.closest('.eu-gw-dialog');
+            // close via button or click on the backdrop (the dialog element itself)
+            if (event.target.closest('[data-eu-gw-close]') || (dialogEl && event.target === dialogEl)) {
+              dialogEl.close();
+            }
+          });
+        })();
+      </script>
+    {%- endif -%}
+
+  {%- when 'full' -%}
+    {%- if eu_img != blank -%}
+      <figure class="eu-gw eu-gw--full">
+        {{
+          eu_img
+          | image_url: width: 1240
+          | image_tag: alt: eu_alt, widths: '600, 900, 1240', sizes: '(min-width: 990px) 820px, 100vw'
+        }}
+      </figure>
+    {%- endif -%}
+{%- endcase -%}

@@ -1,0 +1,269 @@
+/* EU notice on the legal guarantee (snippet eu-gewaehrleistung) */
+.eu-gw img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: none !important;
+}
+
+/* Footer teaser: EU emblem from the notice + text in the footer's contact style */
+.eu-gw--teaser {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-top: 3.2rem;
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.eu-gw__mark {
+  position: relative;
+  flex: 0 0 auto;
+  /* shield in the 1240 x 1754 notice: x 71-299, y 0-308 (incl. 2px air) */
+  width: 3.9rem;
+  aspect-ratio: 228 / 308;
+  overflow: hidden;
+  transition: opacity var(--duration-short, 0.1s) ease;
+}
+
+.eu-gw .eu-gw__mark img {
+  position: absolute;
+  top: 0;
+  left: -31.14%; /* -71 / 228 */
+  width: 543.86%; /* 1240 / 228 */
+  max-width: none;
+  height: auto;
+}
+
+.eu-gw__txt {
+  display: flex;
+  flex-direction: column;
+}
+
+.eu-gw__sub {
+  font-size: 1.3rem;
+  opacity: 0.75;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+.eu-gw--teaser:hover .eu-gw__mark,
+.eu-gw--teaser:focus-visible .eu-gw__mark {
+  opacity: 0.85;
+}
+
+.eu-gw--teaser:hover .eu-gw__sub,
+.eu-gw--teaser:focus-visible .eu-gw__sub {
+  opacity: 1;
+}
+
+/* Mobile/tablet: the TGOT watermark (first footer image block) is centered at 50% of the
+   footer content. The teaser makes the content taller, so anchor the watermark to the
+   address/contact area instead (padding 6rem + half of the ~43rem contact block). */
+@media (width < 992px) {
+  .footer__blocks-wrapper:has(.eu-gw--teaser) .footer-block:has(.footer-block-image):first-of-type {
+    top: 27.5rem;
+  }
+}
+
+/* Product page text link */
+.eu-gw--link {
+  margin: 1.2rem 0 0;
+  font-size: 1.4rem;
+}
+
+.eu-gw--link a,
+.eu-gw--notice a {
+  color: rgb(var(--color-foreground));
+  text-underline-offset: 0.3rem;
+}
+
+/* Cart: full, readable notice in .cart__footer, rendered before subtotal + checkout.
+   Mobile: full width above the box. Tablet: own row above the box, right-aligned.
+   Desktop: next to the box. Keep it readable: do not go below ~42rem. */
+@media screen and (min-width: 750px) {
+  .cart__footer:has(> .eu-gw--notice) {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .cart__footer > .eu-gw--notice {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  /* notice on the far left, subtotal + checkout on the far right: separates information and action */
+  .cart__footer:has(> .eu-gw--notice) {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .cart__footer > .eu-gw--notice {
+    flex: 0 0 46.8rem;
+    width: 46.8rem;
+    margin: 0;
+  }
+
+  .cart__footer > .eu-gw--notice + .cart__blocks {
+    margin-left: 4rem;
+  }
+}
+
+.eu-gw--notice {
+  width: 100%;
+  margin: 1.6rem 0 2.4rem;
+  font-size: 1.4rem;
+  text-align: left;
+}
+
+.eu-gw__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-width: 42rem;
+  margin-left: auto;
+}
+
+.eu-gw__kicker {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.7);
+}
+
+/* Tablet/desktop: calm card so the notice reads as information, not as a second action.
+   The graphic keeps 42rem (card = 42rem + 2 x 2.4rem padding). */
+@media screen and (min-width: 750px) {
+  .eu-gw--notice .eu-gw__inner {
+    max-width: 46.8rem;
+    padding: 2.4rem;
+    gap: 1.2rem;
+    background: rgba(var(--color-foreground), 0.05);
+  }
+}
+
+/* Cart notice: graphic is a zoom button, actions below */
+.eu-gw__zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.eu-gw__zoom:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.3rem;
+}
+
+.eu-gw__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.6rem;
+}
+
+.eu-gw__zoom-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 1.4rem;
+  color: rgb(var(--color-foreground));
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+  cursor: pointer;
+}
+
+/* Large view */
+.eu-gw-dialog {
+  /* fit the whole notice (1240 x 1754) into the viewport, but at least 60rem wide */
+  width: min(92vw, max(60rem, calc((94vh - 6.8rem) * 0.707)));
+  max-height: 94vh;
+  margin: auto; /* theme resets margins; keep the native centered position */
+  inset: 0;
+  padding: 4.8rem 2rem 2rem;
+  border: 0;
+  background: #fff;
+  overflow: auto;
+}
+
+.eu-gw-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.eu-gw-dialog .eu-gw-dialog__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: none !important;
+}
+
+.eu-gw-dialog__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  padding: 1rem;
+  border: 0;
+  background: none;
+  color: #000;
+  cursor: pointer;
+}
+
+.eu-gw-dialog__close svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Sub page */
+.eu-gw-page .main-page-title {
+  word-break: normal; /* undo global break-word: no letter-by-letter wrapping */
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.eu-gw--full {
+  max-width: 82rem;
+  margin: 0 0 4rem;
+}
+
+.eu-gw-page__text {
+  max-width: 82rem;
+}
+
+.eu-gw-page__text-heading {
+  margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 749px) {
+  .eu-gw--teaser {
+    width: 32rem;
+  }
+
+  /* graphic is already shown at full width on mobile: no large view */
+  .eu-gw__zoom-link {
+    display: none;
+  }
+
+  .eu-gw__zoom {
+    cursor: default;
+  }
+
+  .eu-gw__inner {
+    max-width: none;
+  }
+}

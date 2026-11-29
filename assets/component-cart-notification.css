@@ -121,3 +121,17 @@
   margin-bottom: 0.5rem;
   margin-top: 0;
 }
+
+/* "View cart" is the only action in the notification, so it gets the CTA style */
+.button.cart-notification__cta {
+  background: var(--cta);
+  color: var(--secondary);
+  border-color: var(--cta);
+}
+
+.button.cart-notification__cta:hover,
+.button.cart-notification__cta:focus-visible {
+  background: var(--primary);
+  color: var(--secondary);
+  border-color: var(--primary);
+}

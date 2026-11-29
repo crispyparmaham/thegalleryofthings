@@ -180,6 +180,10 @@
                         </ul>
                       {%- endif -%}
 
+                      {%- if block.settings.show_eu_warranty -%}
+                        {% render 'eu-gewaehrleistung', style: 'teaser' %}
+                      {%- endif -%}
+
                     </div>
 
                 {%- endcase -%}
@@ -396,6 +400,13 @@
           "id": "tgot-contact_links",
           "label": "Kontakt Links",
           "default": "footer"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_eu_warranty",
+          "label": "Hinweis zur gesetzlichen Gewährleistung anzeigen",
+          "info": "Zeigt das EU-Emblem der Gewährleistungsgrafik mit Link zur Seite \"gesetzliche-gewaehrleistung\".",
+          "default": true
         }
       ]
     },
