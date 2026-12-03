@@ -13,15 +13,31 @@
 
   Die Grafik selbst wird nicht verändert (farbig, keine Filter). Der Teaser zeigt nur das
   Emblem als Verweis; die rechtlich maßgebliche Darstellung ist 'notice' bzw. 'full'.
+
+  Your-Europe-Link: Die Leitlinien der EU-Kommission sehen neben der Grafik einen klickbaren
+  Link auf das Ziel des QR-Codes vor (online ist der QR-Code nicht anklickbar). Er steht bei
+  'notice', in der Großansicht und bei 'full'. Das Ziel muss zur angezeigten Sprachfassung
+  der Grafik passen; für eine weitere Sprachdatei die URL unten ergänzen.
 {%- endcomment -%}
 
 {%- liquid
   assign eu_lang = request.locale.iso_code | slice: 0, 2 | downcase
   assign eu_file = 'eu-gewaehrleistung-' | append: eu_lang | append: '.jpg'
   assign eu_img = images[eu_file]
+  assign eu_img_lang = eu_lang
   if eu_img == blank
     assign eu_img = images['eu-gewaehrleistung-de.jpg']
+    assign eu_img_lang = 'de'
   endif
+
+  # QR target of the shown language version of the notice
+  case eu_img_lang
+    when 'de'
+      assign eu_ye_url = 'https://europa.eu/youreurope/garantien'
+      assign eu_ye_host = 'europa.eu/youreurope/garantien'
+    else
+      assign eu_ye_url = blank
+  endcase
 
   assign eu_page = pages['gesetzliche-gewaehrleistung']
   assign eu_url = eu_page.url
@@ -32,16 +48,31 @@
     assign eu_teaser_title = 'Legal guarantee'
     assign eu_teaser_sub = 'Your rights as a buyer'
     assign eu_zoom_label = 'Enlarge graphic'
+    assign eu_ye_label = 'More on the EU website "Your Europe":'
+    assign eu_ye_newtab = '(external EU website, opens in a new tab)'
   else
     assign eu_label = 'Informationen zur gesetzlichen Gewährleistung'
     assign eu_alt = 'EU-Mitteilung: mindestens zwei Jahre gesetzliche Gewährleistung'
     assign eu_teaser_title = 'Gesetzliche Gewährleistung'
     assign eu_teaser_sub = 'Ihre Rechte als Käufer*in'
     assign eu_zoom_label = 'Grafik vergrößern'
+    assign eu_ye_label = 'Mehr auf der EU-Website „Ihr Europa“:'
+    assign eu_ye_newtab = '(externe Seite der EU, öffnet in neuem Tab)'
   endif
 
   assign eu_style = style | default: 'link'
 -%}
+
+{%- capture eu_ye_link -%}
+  {%- if eu_ye_url != blank -%}
+    {{ eu_ye_label }}
+    <a href="{{ eu_ye_url }}" target="_blank" rel="noopener" class="eu-gw__ye-link">
+      {{- eu_ye_host -}}
+      <svg class="eu-gw__ext" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+      <span class="visually-hidden">{{ eu_ye_newtab }}</span>
+    </a>
+  {%- endif -%}
+{%- endcapture -%}
 
 {{ 'component-eu-gewaehrleistung.css' | asset_url | stylesheet_tag }}
 
@@ -85,6 +116,9 @@
             {%- if eu_url != blank -%}
               <a href="{{ eu_url }}">{{ eu_label }}</a>
             {%- endif -%}
+            {%- if eu_ye_url != blank -%}
+              <p class="eu-gw__ye">{{ eu_ye_link }}</p>
+            {%- endif -%}
           </div>
         </div>
       </div>
@@ -94,6 +128,9 @@
           <span class="svg-wrapper">{{- 'tgot-icon-close.svg' | inline_asset_content -}}</span>
         </button>
         {{ eu_img | image_url: width: 1240 | image_tag: alt: eu_alt, loading: 'lazy', class: 'eu-gw-dialog__img' }}
+        {%- if eu_ye_url != blank -%}
+          <p class="eu-gw__ye">{{ eu_ye_link }}</p>
+        {%- endif -%}
       </dialog>
 
       <script>
@@ -127,6 +164,9 @@
           | image_url: width: 1240
           | image_tag: alt: eu_alt, widths: '600, 900, 1240', sizes: '(min-width: 990px) 820px, 100vw'
         }}
+        {%- if eu_ye_url != blank -%}
+          <figcaption class="eu-gw__ye">{{ eu_ye_link }}</figcaption>
+        {%- endif -%}
       </figure>
     {%- endif -%}
 {%- endcase -%}

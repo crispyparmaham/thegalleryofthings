@@ -205,6 +205,52 @@
   text-underline-offset: 0.3rem;
 }
 
+/* Your Europe link (QR target of the notice), next to every full display of the graphic */
+.eu-gw__ye {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+/* external link: muted label, separated from the internal links, icon marks "leaves the shop" */
+.eu-gw__ye {
+  color: rgba(var(--color-foreground), 0.75);
+}
+
+.eu-gw__ye a {
+  color: rgb(var(--color-foreground));
+  text-underline-offset: 0.3rem;
+  overflow-wrap: anywhere;
+}
+
+.eu-gw__ext {
+  display: inline-block;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-left: 0.4rem;
+  vertical-align: -0.1rem;
+}
+
+.eu-gw__actions .eu-gw__ye {
+  margin-top: 0.4rem;
+  padding-top: 1.2rem;
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.15);
+  width: 100%;
+}
+
+.eu-gw--full .eu-gw__ye {
+  margin-top: 1.2rem;
+}
+
+.eu-gw-dialog .eu-gw__ye {
+  margin-top: 1.2rem;
+  color: #000;
+}
+
+.eu-gw-dialog .eu-gw__ye a {
+  color: #000;
+}
+
 /* Large view */
 .eu-gw-dialog {
   /* fit the whole notice (1240 x 1754) into the viewport, but at least 60rem wide */
